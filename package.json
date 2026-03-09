@@ -1,0 +1,18 @@
+﻿{
+  "name": "rate-limiter",
+  "version": "1.0.0",
+  "description": "Configurable in-memory rate limiter middleware for Node.js/Express.",
+  "main": "src/rateLimiter.js",
+  "scripts": {
+    "test": "node tests/rateLimiter.test.js",
+    "start": "node examples/example-server.js",
+    "demo": "node examples/example-server.js --demo"
+  },
+  "keywords": [
+    "rate-limit",
+    "middleware",
+    "express",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
